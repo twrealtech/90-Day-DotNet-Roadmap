@@ -1,0 +1,14 @@
+<Solution>
+  <Project Path="DotNetMastery.Day1/DotNetMastery.Day1.csproj" />
+  <Project Path="DotNetMastery.Day10/DotNetMastery.Day10.csproj" Id="8f7817ca-4e74-4d9e-9bbf-747aee52e8ca" />
+  <Project Path="DotNetMastery.Day11/DotNetMastery.Day11.csproj" Id="7ab80521-6f11-4641-9489-8cad178dc9ff" />
+  <Project Path="DotNetMastery.Day12/DotNetMastery.Day12.csproj" />
+  <Project Path="DotNetMastery.Day2/DotNetMastery.Day2.csproj" Id="655d8207-acdb-427e-871e-e2c949d76226" />
+  <Project Path="DotNetMastery.Day3/DotNetMastery.Day3.csproj" Id="39d3a112-0ff9-468f-8ac2-b67b6a5b9dab" />
+  <Project Path="DotNetMastery.Day4/DotNetMastery.Day4.csproj" Id="6e93093f-f3b6-42d1-aaee-ae85f048094a" />
+  <Project Path="DotNetMastery.Day5/DotNetMastery.Day5.csproj" Id="d9c6e5c2-2e5d-4a34-9dc1-77d4d1ba301b" />
+  <Project Path="DotNetMastery.Day6/DotNetMastery.Day6.csproj" Id="1969e54b-cc9c-4b1a-8d30-d0d523e5978f" />
+  <Project Path="DotNetMastery.Day7/DotNetMastery.Day7.csproj" Id="ea9d8d9e-7266-431f-bb18-f2f4597d6573" />
+  <Project Path="DotNetMastery.Day8/DotNetMastery.Day8.csproj" Id="b157d752-81f7-43b2-a4f7-253a6ef4b955" />
+  <Project Path="DotNetMastery.Day9/DotNetMastery.Day9.csproj" Id="e50b4002-3ae1-4cac-9929-2ddddb4c52aa" />
+</Solution>
